@@ -51,13 +51,12 @@ I'm passionate about programming, software development and exploring emerging te
 ![OpenCV](https://skillicons.dev/icons?i=opencv)
 
 ### Areas of Interest
-
 ![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge&logo=openai&logoColor=white)
-![Data Analystics](https://img.shields.io/badge/Machine_Learning-0891B2?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-0891B2?style=for-the-badge&logo=googleanalytics&logoColor=white)
 ![Data Science](https://img.shields.io/badge/Data_Science-2563EB?style=for-the-badge&logo=databricks&logoColor=white)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-9333EA?style=for-the-badge&logo=openai&logoColor=white)
 ![Computer Vision](https://img.shields.io/badge/Computer_Vision-0D9488?style=for-the-badge&logo=opencv&logoColor=white)
-![Data Analysis](https://img.shields.io/badge/Data_Analysis-0891B2?style=for-the-badge&logo=googleanalytics&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-DB2777?style=for-the-badge&logo=pytorch&logoColor=white)
 
 ---
 
