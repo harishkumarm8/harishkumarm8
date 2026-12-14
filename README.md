@@ -22,7 +22,7 @@ I'm passionate about programming, software development and exploring emerging te
 
 - 🎓 Artificial Intelligence & Data Science Student.
 - 🐍 Interested in Python Development.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🤖 Exploring Artificial Intelligence and Data Analysis.
 - ✨ Interested in Generative AI and Deep Learning.
 - 🌐 Interested in Web Development.
 - 🚀 Building practical projects and improving my technical skills.
@@ -57,6 +57,7 @@ I'm passionate about programming, software development and exploring emerging te
 ![Data Science](https://img.shields.io/badge/Data_Science-2563EB?style=for-the-badge&logo=databricks&logoColor=white)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-9333EA?style=for-the-badge&logo=openai&logoColor=white)
 ![Computer Vision](https://img.shields.io/badge/Computer_Vision-0D9488?style=for-the-badge&logo=opencv&logoColor=white)
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-0891B2?style=for-the-badge&logo=googleanalytics&logoColor=white)
 
 ---
 
