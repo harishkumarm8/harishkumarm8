@@ -1,10 +1,14 @@
+
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2500&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Artificial+Intelligence+%26+Data+Science;Python+Developer;Exploring+Generative+AI;Building+Projects+Every+Day!)](https://git.io/typing-svg)
+<!-- ANIMATED HEADER -->
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:050014,25:1B1464,60:5B21B6,100:00D4FF&height=180&section=header&animation=twinkling)
 
-![Profile Views](https://komarev.com/ghpvc/?username=harishkumarm8&label=PROFILE+VIEWS&color=00D4FF&style=for-the-badge)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=9B8CFF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Artificial+Intelligence+%26+Data+Science;Python+Developer;Exploring+Generative+AI;Building+Projects+Every+Day!)](https://git.io/typing-svg)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/harishkumarm8)
+![Profile Views](https://komarev.com/ghpvc/?username=harishkumarm8&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harishkumarm8)
 
 </div>
 
@@ -48,11 +52,11 @@ I'm passionate about programming, software development and exploring emerging te
 
 ### Areas of Interest
 
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Data Analystics](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Data Science](https://img.shields.io/badge/Data_Science-0077B5?style=for-the-badge&logo=databricks&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge&logo=openai&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-00A896?style=for-the-badge&logo=opencv&logoColor=white)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge&logo=openai&logoColor=white)
+![Data Analystics](https://img.shields.io/badge/Machine_Learning-0891B2?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Data Science](https://img.shields.io/badge/Data_Science-2563EB?style=for-the-badge&logo=databricks&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-9333EA?style=for-the-badge&logo=openai&logoColor=white)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-0D9488?style=for-the-badge&logo=opencv&logoColor=white)
 
 ---
 
@@ -60,28 +64,28 @@ I'm passionate about programming, software development and exploring emerging te
 
 ### 01. Bus System
 
-[![Bus System](https://img.shields.io/badge/VIEW_PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/harishkumarm8/Bus_System)
+[![Bus System](https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harishkumarm8/Bus_System)
 
 - **Repository:** Bus_System
 - **Language:** CSS
 
 ### 02. Grace IIC Dashboard
 
-[![Grace IIC Dashboard](https://img.shields.io/badge/VIEW_PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/harishkumarm8/Grace_IIC_Dashboard)
+[![Grace IIC Dashboard](https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harishkumarm8/Grace_IIC_Dashboard)
 
 - **Repository:** Grace_IIC_Dashboard
 - **Language:** JavaScript
 
 ### 03. Exam Hall Allocation
 
-[![Exam Hall Allocation](https://img.shields.io/badge/VIEW_PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/harishkumarm8/exam-hall-allocation-vercel)
+[![Exam Hall Allocation](https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harishkumarm8/exam-hall-allocation-vercel)
 
 - **Repository:** exam-hall-allocation-vercel
 - **Language:** HTML
 
 ### 04. Question Paper Generator
 
-[![Question Paper Generator](https://img.shields.io/badge/VIEW_PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/harishkumarm8/question-paper-generator)
+[![Question Paper Generator](https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harishkumarm8/question-paper-generator)
 
 - **Repository:** question-paper-generator
 - **Language:** JavaScript
@@ -90,23 +94,34 @@ I'm passionate about programming, software development and exploring emerging te
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harishkumarm8&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harishkumarm8&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harishkumarm8&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=00D4FF&text_color=FFFFFF&rank_icon=github)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=harishkumarm8&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harishkumarm8&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF&langs_count=8)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=harishkumarm8&hide_border=true&background=0D1117&stroke=7C3AED&ring=00D4FF&fire=FF4DFF&currStreakNum=FFFFFF&sideNums=00D4FF&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=AAAAAA)
+
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=harishkumarm8&bg_color=1a1b27&color=70a5fd&line=00d4ff&point=ffffff&area=true&hide_border=true)
+<div align="center">
+
+![Contribution Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harishkumarm8&theme=tokyonight)
+
+</div>
+
 
 ---
 
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harishkumarm8)
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harishkumarm8)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harish-kumar-marimuthu/)
 
@@ -116,9 +131,12 @@ I'm passionate about programming, software development and exploring emerging te
 
 **LinkedIn:** [Harish Kumar Marimuthu](https://www.linkedin.com/in/harish-kumar-marimuthu/)
 
+</div>
+
 ---
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:203A43,100:00D4FF&height=120&section=footer)
+<!-- ANIMATED FOOTER -->
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,30:4C1D95,65:1B1464,100:050014&height=160&section=footer&animation=twinkling)
 
 <div align="center">
 
